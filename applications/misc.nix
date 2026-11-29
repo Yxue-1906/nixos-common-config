@@ -7,15 +7,12 @@
   environment.systemPackages = with pkgs; [
     busybox # for common useful tools like nslookup and so on
 
+    keepassxc
+
     git-crypt
     home-manager
     _7zz
   ];
-
-  # make GVFS happy
-  services.samba-wsdd = {
-    enable = true;
-  };
 
   programs.direnv = {
     enable = true;
